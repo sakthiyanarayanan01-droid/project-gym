@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StayStrong — Fitness For Every Body</title>
+<meta name="description" content="StayStrong is a gym built for every body — first-timers, lifers, and everyone training in between. Beginner-friendly coaching, all-levels classes, one mission: get every person stronger.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Bootstrap (grid utilities only — visual system is custom) -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="nav__logo">Stay<span>Strong</span></a>
+    <ul class="nav__links">
+      <li><a href="index.html" class="is-active">Home</a></li>
+      <li><a href="classes.html">Classes</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="location.html">Location</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav__right">
+      <a href="pricing.html" class="btn btn--coral">Join Now</a>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero">
+  <div class="hero__bg" style="background-image:url('https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=1800&auto=format&fit=crop');"></div>
+  <div class="wrap hero__content">
+    <span class="eyebrow">Open to every body</span>
+    <h1>Strength is for <span class="coral">everyone.</span></h1>
+    <p>No experience required, no body type excluded. StayStrong exists to get every person stronger than they were yesterday — whether that's your first warm-up or your fiftieth PR.</p>
+    <div class="hero__actions">
+      <a href="pricing.html" class="btn btn--coral">Join Now</a>
+      <a href="classes.html" class="btn btn--ghost">View Classes</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== CAPACITY BAR (signature element) ===================== -->
+<section class="bar-band">
+  <div class="wrap">
+    <div class="bar-band__label">
+      <span class="eyebrow" style="margin-bottom:0;">Who's loaded on the bar</span>
+      <p style="font-size:0.85rem; max-width:380px;">Every plate on this bar is a different person, at a different stage. The bar holds all of them.</p>
+    </div>
+    <div class="barbell">
+      <div class="barbell__sleeve"></div>
+      <div class="barbell__track">
+        <div class="plate"><strong>500+</strong><span>Active Members</span></div>
+        <div class="plate"><strong>14–70</strong><span>Age Range</span></div>
+        <div class="plate"><strong>12</strong><span>Certified Coaches</span></div>
+        <div class="plate"><strong>0</strong><span>Days Judged</span></div>
+      </div>
+      <div class="barbell__sleeve barbell__sleeve--end"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY STAYSTRONG ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">Why StayStrong</span>
+      <h2>Built so the first day feels like the hundredth.</h2>
+    </div>
+    <div class="grid grid--4">
+      <div class="feature-card">
+        <span class="feature-card__num">01</span>
+        <h3>Beginner Friendly</h3>
+        <p>Every new member gets a real walkthrough — equipment, form, pacing — before they're left to figure it out alone.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-card__num">02</span>
+        <h3>Expert Coaches</h3>
+        <p>Certified trainers who coach the person in front of them, not a generic program pulled off a shelf.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-card__num">03</span>
+        <h3>Flexible Hours</h3>
+        <p>Open early, open late. Train around your job, your kids, your sleep schedule — not the other way around.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-card__num">04</span>
+        <h3>All Levels, One Room</h3>
+        <p>First rep or fiftieth PR — same floor, same equipment, same respect. No separate room for "beginners."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROGRAMS ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="eyebrow">Our Programs</span>
+      <h2>Pick a path. Change it whenever you want.</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="prog-card">
+          <img class="prog-card__img" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=900&auto=format&fit=crop" alt="Strength training session">
+          <div class="prog-card__body">
+            <span class="prog-card__tag">All Levels</span>
+            <h3>Strength Training</h3>
+            <p>Barbell fundamentals to advanced programming, scaled to where you actually are right now.</p>
+            <a href="classes.html" class="prog-card__link">Learn More →</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="prog-card">
+          <img class="prog-card__img" src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=900&auto=format&fit=crop" alt="HIIT cardio class">
+          <div class="prog-card__body">
+            <span class="prog-card__tag">Beginner+</span>
+            <h3>Cardio & HIIT</h3>
+            <p>Short, intense, and modifiable — every move has a lower-impact version on standby.</p>
+            <a href="classes.html" class="prog-card__link">Learn More →</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="prog-card">
+          <img class="prog-card__img" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=900&auto=format&fit=crop" alt="Group fitness class">
+          <div class="prog-card__body">
+            <span class="prog-card__tag">All Levels</span>
+            <h3>Group Classes</h3>
+            <p>Train alongside people at every stage. The energy carries you further than you'd go solo.</p>
+            <a href="classes.html" class="prog-card__link">Learn More →</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="prog-card">
+          <img class="prog-card__img" src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=900&auto=format&fit=crop" alt="Personal training session">
+          <div class="prog-card__body">
+            <span class="prog-card__tag">1-on-1</span>
+            <h3>Personal Training</h3>
+            <p>A coach who plans around your goals, your schedule, and your starting point — not a template.</p>
+            <a href="classes.html" class="prog-card__link">Learn More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="section">
+  <div class="wrap">
+    <div class="section__head section__head--center mx-auto">
+      <span class="eyebrow">Member Voices</span>
+      <h2>Real people. Real starting points.</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testi-card">
+          <p class="quote">I hadn't worked out in fifteen years. Nobody here made me feel like I was behind — I just started where I was.</p>
+          <div class="testi-person">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=200&auto=format&fit=crop" alt="Member portrait">
+            <div><strong>Renu K.</strong><span>Member since 2024</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testi-card">
+          <p class="quote">The coaches actually watch your form. I went from "scared of the squat rack" to using it confidently in about a month.</p>
+          <div class="testi-person">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop" alt="Member portrait">
+            <div><strong>Arjun M.</strong><span>Member since 2023</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testi-card">
+          <p class="quote">At 58, I wasn't sure a gym like this would have a place for me. It does. Every class has a version I can do.</p>
+          <div class="testi-person">
+            <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?q=80&w=200&auto=format&fit=crop" alt="Member portrait">
+            <div><strong>Sandra P.</strong><span>Member since 2022</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA BANNER ===================== -->
+<section class="cta-banner" style="border-bottom:1px solid var(--line-soft);">
+  <span class="eyebrow">Start Today</span>
+  <h2>Your fitness journey<br>starts here.</h2>
+  <p>The hardest rep is the first one. After that, you've got a coach, a class, and a room full of people who get it.</p>
+  <a href="pricing.html" class="btn btn--coral">Join Now</a>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__logo">Stay<span>Strong</span></a>
+        <p>A gym built for every body, every stage, every goal. We make people fit — all people.</p>
+        <a href="location.html" class="footer__loc">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>14 Anna Salai, T. Nagar, Chennai — Get directions</span>
+        </a>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="classes.html">Classes</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Gym</h4>
+        <ul>
+          <li><a href="location.html">Location</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="pricing.html">Membership</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon–Fri: 5am – 10pm</li>
+          <li>Sat–Sun: 7am – 8pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 StayStrong. All rights reserved. | Built by <a href="../index.html" class="footer__credit-link">Sakthi</a></span>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 22.4.36a9.09 9.09 0 0 1-2.88 1.1A4.52 4.52 0 0 0 16.11 0c-2.5 0-4.52 2.02-4.52 4.52 0 .35.04.7.11 1.03A12.94 12.94 0 0 1 1.64.9a4.48 4.48 0 0 0 1.4 6.04A4.52 4.52 0 0 1 .96 6.4v.06c0 2.2 1.56 4.03 3.64 4.46a4.52 4.52 0 0 1-2.04.08 4.53 4.53 0 0 0 4.22 3.14A9.07 9.07 0 0 1 0 19.54 12.8 12.8 0 0 0 6.92 21.5c8.3 0 12.84-6.88 12.84-12.84 0-.2 0-.39-.01-.58A9.22 9.22 0 0 0 23 3z"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" aria-label="Back to top">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
